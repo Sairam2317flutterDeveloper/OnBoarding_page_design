@@ -21,7 +21,7 @@ class _OnboardingState extends State<Onboarding> {
               mainAxisAlignment: MainAxisAlignment.end,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
+                SizedBox(
                   // color: Colors.deepOrange,
                   width: 180, // give size to the stack
                   height: 100,
@@ -79,7 +79,7 @@ class _OnboardingState extends State<Onboarding> {
               mainAxisAlignment: MainAxisAlignment.start,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
+                SizedBox(
                   // color: Colors.deepOrange,
                   width: 180, // give size to the stack
                   height: 130,
