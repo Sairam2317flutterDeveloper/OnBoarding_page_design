@@ -180,7 +180,7 @@ class _SignInPageState extends State<SignInPage> {
                 GestureDetector(
                   onTap: () {},
                   child: const Text(
-                    "Sign up.",
+                    "Sign up chat_app.",
                     style: TextStyle(
                       color: Colors.pink,
                       fontWeight: FontWeight.bold,
